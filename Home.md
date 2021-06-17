@@ -5,3 +5,4 @@ PageAmp is designed around a few simple but carefully selected concepts that, pu
 * [Macros](Macros), with `<:define>` and `<:slot>`
 * [Kits](Kits), combining modules and macros
 * [Data Binding](Data-Binding), with `:data`, `[[data expressions]]` and `<:datasource>`
+* [Data Sources](Data-Sources), with `<:datasource>`
