@@ -1,4 +1,4 @@
-PageAmp is designed around a few simple, but carefully selected ideas that, put together, deliver exceptional value:
+PageAmp is designed around a few simple but carefully selected concepts that, put together, provide exceptional value:
 
 * [Reactive Logic](Reactive-Logic), with `:attributes` and `[[expressions]]`
 * [Modules](Modules), with `<:include>` and `<:import>`
