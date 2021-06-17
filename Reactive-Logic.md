@@ -1,3 +1,9 @@
+Much like a traditional web server side technology, PageAmp handles page requests to generate HTML. But like a modern reactive framework, it doesn't treat your HTML as a text-based template. It loads it into a server-side virtual DOM and processes its presentation logic just like the browser does when it receives the page.
+
+This is called server-side rendering in the context of modern reactive frameworks like React. They were born for the browser only, where they can provide a modern user experience, which made them great for web apps. At the same time, though, it made them ill suited for web sites: search engines don't get pages complete with their content, because they're designed to be populated dynamically in the client.
+
+You can mitigate the problem by generating static pages intended for search engines, or use a server-side rendering technique. The latter being an afterthought, this is not for the faint hearted. Plus, it requires Node.js for hosting, which is definitely not feasible for the average project.
+
 ## Logic Attributes
 
 ## Logic Expressions
