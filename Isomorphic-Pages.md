@@ -4,7 +4,7 @@ Much like a traditional server-side technology for the Web, PageAmp handles page
 >
 > With React & co you can mitigate the problem by generating static pages expressly for search engines, or use a server-side rendering technique. But the former is cumbersome, and the latter involves a [pretty complex setup](https://www.digitalocean.com/community/tutorials/react-server-side-rendering#step-3-—-configuring-webpack-babel-and-npm-scripts). Plus it requires Node.js for hosting, which isn't an option for most projects.
 
-With PageAmp you get the good and are spared the bad of a reactive framework. It was designed from the ground up to support server-side rendering by default on a variety of server-side environments.
+With PageAmp you get the good and are spared the bad of a reactive framework. It was designed from the ground up to support server-side rendering out of the box on a variety of server-side environments.
 
 ### An example
 
@@ -12,7 +12,7 @@ This source page:
 
 ```html
 <html>
-  <body :count=[[10]] :ev_click=[[count++]]>
+  <body :count=[[10]] :event-click=[[count++]]>
     Count: [[count]]
   </body>
 </html>
