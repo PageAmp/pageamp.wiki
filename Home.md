@@ -1,6 +1,6 @@
 PageAmp is designed around a few carefully selected concepts which, combined, provide exceptional value:
 
-* [Isomorphic Pages](concepts/Isomorphic-Pages.md)
+* [Isomorphic Pages](Isomorphic-Pages.md)
 * [Reactive Logic](Reactive-Logic), with `:attributes` and `[[expressions]]`
 * [Modules](Modules), with `<:include>` and `<:import>`
 * [Macros](Macros), with `<:define>` and `<:slot>`
