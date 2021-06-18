@@ -1,4 +1,4 @@
-Much like a traditional server-side technology for the Web, PageAmp handles page requests to generate dynamic HTML. But like a modern reactive framework, it doesn't treat your source pages as a text-based template: it loads them into a virtual DOM and processes their presentation logic just like the browser does when it receives them.
+Much like a traditional server-side technology for the Web, PageAmp handles page requests to generate dynamic HTML. But like a modern reactive framework, it doesn't treat your source pages as text-based templates: it loads them into a virtual DOM and processes their presentation logic there just like the browser does.
 
 This is called server-side rendering in the context of modern reactive frameworks like React. They were born for the browser, where they can provide a modern user experience, which made them great for web apps. But at the same time it made them ill suited for web sites: search engines don't get complete, indexable pages, because they're designed to be populated dynamically in the client.
 
