@@ -75,7 +75,7 @@ For example this code:
 ```html
 <body :count=[[0]]
       :on-count=[[delayedSet('count', count + 1, 1)]]>
-		Seconds: [[count]]
+    Seconds: [[count]]
 </body>
 ```
 
