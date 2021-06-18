@@ -13,7 +13,7 @@ For example this page:
 </html>
 ```
 
-incorporates into its `<head>` tag the content of the root tag defined in *style.htm*:
+incorporates into its `<head>` the content of the root tag in *style.htm*:
 
 ```html
 <lib>
@@ -48,7 +48,7 @@ so the output HTML looks like this:
 
 > Note: inclusion doesn't work at text level but rather in a server-side virtual DOM.
 
-In PageAmp parliance, *style.htm* is called a *module*.
+In PageAmp parlance, *style.htm* is called a *module*.
 
 A module's root tag can have any name, and its attributes are called *module attributes*.
 
@@ -56,7 +56,7 @@ A module's root tag can have any name, and its attributes are called *module att
 
 Root tag's attributes in a module are special: they are copied to the `<:include>`'s parent tag *unless an attribute with the same name is already there*.
 
-This may sound confusing, but in practice it's a quite useful behaviour: modules can specify default values for logic attributes they use, which can be overridden where they are included.
+This may sound confusing, but in practice it's a quite useful behaviour: modules can specify default values for logic attributes they use, which can be optionally overridden where they are included.
 
 For example, given a module *icon.htm*:
 

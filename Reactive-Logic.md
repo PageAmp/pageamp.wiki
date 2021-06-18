@@ -136,8 +136,8 @@ For example:
   </head>
   <body>
     <!--
-			expressions here cannot directly see "bgColor"
-		-->
+      expressions here cannot directly see "bgColor"
+    -->
   </body>
 </html>
 ```
@@ -155,9 +155,9 @@ Elements, though, can be given a logic name with `:aka`:
   </head>
   <body>
     <!--
-			expressions here can see "head" so they can
-			indirectly access "bgColor" through it
-		-->
+      expressions here can see "head" so they can
+      indirectly access "bgColor" through it
+    -->
     [[head.bgColor]]
   </body>
 </html>
