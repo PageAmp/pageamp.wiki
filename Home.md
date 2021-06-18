@@ -1,4 +1,4 @@
-PageAmp is designed around a few carefully selected concepts which, combined, provide exceptional value:
+PageAmp is designed around a few concepts which, combined, provide exceptional value:
 
 * [Isomorphic Pages](Isomorphic-Pages)
 * [Reactive Logic](Reactive-Logic), with `:attributes` and `[[expressions]]`
@@ -8,3 +8,4 @@ PageAmp is designed around a few carefully selected concepts which, combined, pr
 * [Data Binding](Data-Binding), with `:data`, `[[data expressions]]` and `<:datasource>`
 * [Data Sources](Data-Sources), with `<:datasource>`
 * [Server-side Options](Server-side-Options)
+
