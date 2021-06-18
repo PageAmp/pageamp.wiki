@@ -58,7 +58,7 @@ Root tag's attributes in a module are special: they are copied to the `<:include
 
 This may sound confusing, but in practice it's a quite useful behaviour: modules can specify default values for logic attributes they use, which can be optionally overridden where they are included.
 
-For example, given a module *icon.htm*:
+For example, given a module *icon.htm*, defining a [fontawesome](https://fontawesome.com) icon:
 
 ```html
 <lib :icon_name="square">
@@ -66,7 +66,7 @@ For example, given a module *icon.htm*:
 </lib>
 ```
 
-you can use its *module attribute* `:iconName` like this:
+you can use its *module attribute* `:icon_name` like this:
 
 ```html
 <span :icon_name="circle">
@@ -82,7 +82,7 @@ which results in this output:
 </span>
 ```
 
-(if you omit `:icon_name` in the `<span>` the icon will be module's default, i.e. a circle)
+(if you omit `:icon_name` in the `<span>`, the icon will be module's default, i.e. a circle)
 
 >  Note: by convention *module attributes* are prefixed with `<module-name>_` to prevent conflicts.
 
