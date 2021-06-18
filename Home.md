@@ -7,4 +7,4 @@ PageAmp is designed around a few carefully selected concepts which, combined, pr
 * [Kits](Kits), combining modules and macros
 * [Data Binding](Data-Binding), with `:data`, `[[data expressions]]` and `<:datasource>`
 * [Data Sources](Data-Sources), with `<:datasource>`
-
+* [Server-side Options](Server-side-Options)
