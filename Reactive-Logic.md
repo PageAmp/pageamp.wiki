@@ -117,9 +117,15 @@ In this example:
 
 the body text expression gets updated and re-applied to the page each time `:count` changes value.
 
+### Multi-line, Multi-statement Expressions
+
+TBD
+
+### Functions
+
 ## Logic scopes
 
-PageAmp doesn't treat HTML as plain test, like a templating engine would do. Both in the server and in the client, HTML is parsed into an actual DOM before page logic is executed.
+PageAmp doesn't treat HTML as plain text, like a templating engine would do. Both in the server and in the client, HTML is parsed into an actual DOM before page logic is executed.
 
 Expressions can see logic attributes defined in their own element as well as in all its parent nodes.
 
