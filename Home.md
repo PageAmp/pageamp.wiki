@@ -10,6 +10,7 @@ PageAmp is designed around a few concepts which, combined, provide exceptional v
 
 Appendices
 
+* [PageAmp Kit](PageAmp-Kit)
 * [Preprocessor](Preprocessor)
 * [Scripting](Scripting)
 * [Server-side Options](Server-side-Options)
