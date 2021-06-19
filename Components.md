@@ -38,6 +38,8 @@ which would generate:
 <code>...</code>
 ```
 
+> Note: custom tag names *must* include a `-` character. This is done to encourage proper naming. Project-wide tags may start with `my-` or `app-` prefixes, for example. Reusable components should be given names prefixed with a common collection name, as it's done with [kits](Kits).
+
 ### Defaults
 
 A custom tag can declare default values for the attributes it relies on:

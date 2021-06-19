@@ -1,6 +1,6 @@
-Kits leverage [modules](Modules) and [components](Components) to create coherent and visually themable collections of user interface building blocks. They are not called "libraries" to avoid confusion with JavaScript libraries you may use in your projects.
+Kits leverage [modules](Modules) and [components](Components) to create coherent and visually themable collections of UI building blocks. They are not called "libraries" to avoid confusion with JavaScript libraries you may use in your projects.
 
-Kits live in their own directory placed in the server's document root. prefixed with a `.` to prevent conflicts and keep them out of the way.
+Kits live in their own directory placed in the server's document root, prefixed with a `.` to prevent conflicts and keep them out of the way.
 
 Let's create a very simple one to show their features.
 
@@ -96,7 +96,8 @@ This is its output HTML:
 Notes:
 
 * Our kit defines basic page styles and an *sk-icon* component.
-* The kit defines the `:sk_page_fontFamily` and `:sk_icon_color` [module attributes](Modules).
+* Kits name all their CSS classes and components with a common prefix, *sk* in our example.
+* The kit defines the `:sk_base_fontFamily` and `:sk_icon_color` [module attributes](Modules).
 * The kit includes the resources it needs in its *res/* directory.
 * *index.html* overrides `:sk_icon_color` to "blue".
 * *index.html* imports the whole kit using */.samplekit/sk.htm*, but components are designed to be usable even when imported one by one, and in turn import all their prerequisite modules.
