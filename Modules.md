@@ -98,5 +98,5 @@ The `<:import>` tag will guarantee that no matter where a certain module is impo
 
 > Note: the `src` attribute in both `<:include>` and `<:import>` can either specify an absolute path, starting with a `/`, or a path relative to the location of the page (or module) where it's used.
 >
-> The root of the path is web server's document root. The preprocessor supports relative path starting with `../` but will prevent accessing files outside the root for.
+> The root of the path is web server's document root. The preprocessor supports `../` paths but will prevents access to files outside the root.
 
