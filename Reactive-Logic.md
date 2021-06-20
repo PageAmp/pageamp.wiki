@@ -94,7 +94,11 @@ For example this code:
 
 will initially display "Clicks count: 0" and will then change at each user click.
 
-### AKA
+### :data
+
+`:data` is a reserved attribute name, used to give an element a `[data context](Data-Binding).
+
+### :aka
 
 `:aka` is a reserved attribute name, used to give a logic name to page elements.
 
