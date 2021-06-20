@@ -1,4 +1,4 @@
-Data binding support in PageAmp build on reactive [expressions](Reactive-Logic#logic-expressions) and [scopes](Reactive-Logic#logic-scopes).
+Data binding support in PageAmp builds on [expressions](Reactive-Logic#logic-expressions) and [scopes](Reactive-Logic#logic-scopes).
 
 ## Data Context
 
