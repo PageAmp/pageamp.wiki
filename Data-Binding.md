@@ -22,8 +22,6 @@ generates this output:
 
 So far, nothing new compared to normal PageAmp behaviour: it could actually be implemented using any other name for the `:data` attribute.
 
-TBD: data context cascading, refinement/replacement
-
 ## Data Attribute
 
 What makes `:data` special, is:
@@ -48,6 +46,8 @@ generates:
   <div>Role: </div>
 </div>
 ```
+
+TBD: data context cascading, refinement/replacement
 
 ## Replication
 
@@ -75,7 +75,7 @@ generates this output:
 </div>
 ```
 
-When `:data` value change, replication is updated: array lenght increases some new clones are added, if it decreases dome old clones are removes, and if it stays the same all old clones are retained. In any case, of course, the contents of the remaining clones are updated.
+When `:data` value change, replication is updated: if array lenght increases some new clones are added, if it decreases dome old clones are removed, and if it stays the same all old clones are retained. In any case, of course, the contents of the retained clones are updated.
 
 Elements with a `:data` attribute can declare handlers for added and removed clones with `:on-add-clone` and `:on-remove-clone`. This can be used to implement visual animation for clone addition and removal.
 
