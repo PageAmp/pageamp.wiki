@@ -75,7 +75,7 @@ generates this output:
 </div>
 ```
 
-When `:data` value change, replication is updated: if array lenght increases some new clones are added, if it decreases dome old clones are removed, and if it stays the same all old clones are retained. In any case, of course, the contents of the retained clones are updated.
+When `:data` value change, replication is updated: if array length increases some new clones are added, if it decreases some old clones are removed, and if it stays the same all old clones are retained. In any case, of course, the contents of retained clones are updated.
 
 Elements with a `:data` attribute can declare handlers for added and removed clones with `:on-add-clone` and `:on-remove-clone`. This can be used to implement visual animation for clone addition and removal.
 
