@@ -6,10 +6,10 @@ A data source can either be static or dynamic. A *static* one includes its own d
 
 ```html
 <:datasource :aka="people">
-	[
+  [
     {"name":"Ann", "role":"Admin"},
     {"name":"Joe", "role":"Account"}
-	]
+  ]
 </:datasource>
 ```
 
@@ -38,5 +38,9 @@ TBD
 
 ## API
 
-TBD
+### :url
+
+### :type
+
+Default: "application/json"
 

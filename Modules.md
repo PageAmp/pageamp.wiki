@@ -100,3 +100,7 @@ The `<:import>` tag will guarantee that no matter where a certain module is impo
 >
 > The root of the path is web server's document root. The preprocessor supports `../` paths but will prevents access to files outside the root.
 
+## Textual Inclusion
+
+Both `<:include>` and `<:import>` will import plain text rather than *modules* if the target file's extension isn't  `.htm`.
+
