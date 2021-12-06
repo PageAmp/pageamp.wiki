@@ -326,5 +326,5 @@ To recap, components:
 * include their default CSS classes, prefixed with their name
 * provide one or mode custom tags, also prefixed with their name.
 
-PageAmp components are the basis upon which [kits](Kits), coherent and visually themable collections of components, are based.
+PageAmp components are the building blocks upon which [kits](Kits), coherent and visually themable collections of components, are based.
 
