@@ -62,7 +62,7 @@ For example, given a module *icon.htm*, defining a [fontawesome](https://fontawe
 
 ```html
 <lib :icon_name="square">
-  <i class="fas fa-[[iconName]]"></i>
+  <i class="fas fa-[[icon_name]]"></i>
 </lib>
 ```
 
