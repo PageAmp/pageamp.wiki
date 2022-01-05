@@ -203,7 +203,7 @@ For example a module */components/app-product.htm* could look like this:
     .app-product > .name {
       font-weight: bold;
     }
-    .app-product > .name {
+    .app-product > .price {
       font-style: italic;
     }
   </style>
@@ -324,7 +324,7 @@ To recap, components:
 
 * are defined in their own eponymous [modules](Modules)
 * include their default CSS classes, prefixed with their name
-* provide one or mode custom tags, also prefixed with their name.
+* provide one or more custom tags, also prefixed with their name.
 
 PageAmp components are the building blocks upon which [kits](Kits), coherent and visually themable collections of components, are based.
 
