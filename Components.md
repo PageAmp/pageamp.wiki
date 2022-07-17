@@ -188,7 +188,7 @@ which generates this when used:
 
 Custom tags can be defined and used in the context of a project without too much thought: they are mainly used to avoid repeating code and make it more readable by giving meaningful names to blocks of HTML.
 
-When a custom tag proves useful in general, and could be reused in other project, it's a good idea to turn it into a proper component.
+When a custom tag proves useful in general, and could be reused in other projects, it's a good idea to turn it into a proper component.
 
 Components are defined in their own [module](Modules) and include their default styling.
 
@@ -196,6 +196,7 @@ For example a module */components/app-product.htm* could look like this:
 
 ```html
 <lib>
+
   <style>
     .app-product {
       border: 1px solid rgba(0,0,0,.15);
@@ -207,6 +208,7 @@ For example a module */components/app-product.htm* could look like this:
       font-style: italic;
     }
   </style>
+
   <:define tag="app-product"
       class="app-product"
       :name="Product"
@@ -214,6 +216,7 @@ For example a module */components/app-product.htm* could look like this:
     <div class="name">Name: [[name]]</div>
     <div class="price">Price: [[price]]</div>
   </:define>
+
 </lib>
 ```
 
@@ -282,6 +285,7 @@ Or, they can provide styling options themselves:
 <lib :app_product_fg="#000"
      :app_product_bg="#fff"
      :app_product_border="1px solid rgba(0,0,0,.15)">
+
   <style>
     .app-product {
       color: [[app_product_fg]];
@@ -295,6 +299,7 @@ Or, they can provide styling options themselves:
       font-style: italic;
     }
   </style>
+
   <:define tag="app-product"
       class="app-product"
       :name="Product"
@@ -302,6 +307,7 @@ Or, they can provide styling options themselves:
     <div class="name">Name: [[name]]</div>
     <div class="price">Price: [[price]]</div>
   </:define>
+
 </lib>
 ```
 
@@ -327,4 +333,3 @@ To recap, components:
 * provide one or more custom tags, also prefixed with their name.
 
 PageAmp components are the building blocks upon which [kits](Kits), coherent and visually themable collections of components, are based.
-
